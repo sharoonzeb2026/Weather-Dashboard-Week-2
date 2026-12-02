@@ -1,0 +1,230 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="shortcut icon" href="weather.png" type="image/png">
+    <link rel="stylesheet" href="style.css">
+
+    <title>Weather Dashboard</title>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+
+        <h1>☀️ Weather Dashboard</h1>
+
+        <!-- Search Form -->
+        <form id="searchForm">
+
+            <input
+                type="search"
+                id="cityInput"
+                name="city"
+                placeholder="Enter Your City Name"
+                aria-label="Enter your city name"
+            >
+
+            <button type="submit">
+                Search City
+            </button>
+
+        </form>
+
+        <p id="errorMessage" role="alert"></p>
+
+    </header>
+
+
+    <!-- CURRENT WEATHER -->
+    <section class="currentweather">
+
+        <h2 id="cityName">Peshawar</h2>
+
+        <p>
+            <span id="temperature">24°C</span>
+            <span id="weatherCondition">Partly Cloudy 🌤️</span>
+        </p>
+
+        <hr>
+
+        <div class="weather-details">
+
+            <p>
+                💨 Wind:
+                <span id="windSpeed">15 km/h</span>
+            </p>
+
+            <p>
+                💧 Humidity:
+                <span id="humidity">45%</span>
+            </p>
+
+        </div>
+
+        <!-- Temperature Unit Button -->
+        <button type="button" id="unitToggle">
+            Switch to °F
+        </button>
+
+    </section>
+
+
+    <!-- 7 DAYS FORECAST -->
+    <div class="nextforecast">
+
+        <h3>7 DAYS FORECAST</h3>
+
+        <div class="forecast-container" id="forecastContainer">
+
+
+            <!-- MONDAY -->
+            <div class="card card-row">
+
+                <div class="card-body1">
+
+                    <h4 class="card-title1">Monday</h4>
+
+                    <p class="card-text1">☀️</p>
+
+                    <p class="card-text1">
+                        <small>Max: 28°C | Min: 18°C</small>
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <!-- TUESDAY -->
+            <div class="card card-row">
+
+                <div class="card-body2">
+
+                    <h4 class="card-title2">Tuesday</h4>
+
+                    <p class="card-text2">🌤️</p>
+
+                    <p class="card-text2">
+                        <small>Max: 26°C | Min: 17°C</small>
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <!-- WEDNESDAY -->
+            <div class="card card-row">
+
+                <div class="card-body3">
+
+                    <h4 class="card-title3">Wednesday</h4>
+
+                    <p class="card-text3">🌧️</p>
+
+                    <p class="card-text3">
+                        <small>Max: 22°C | Min: 15°C</small>
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <!-- THURSDAY -->
+            <div class="card card-row">
+
+                <div class="card-body4">
+
+                    <h4 class="card-title4">Thursday</h4>
+
+                    <p class="card-text4">☁️</p>
+
+                    <p class="card-text4">
+                        <small>Max: 24°C | Min: 16°C</small>
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <!-- FRIDAY -->
+            <div class="card card-row">
+
+                <div class="card-body5">
+
+                    <h4 class="card-title5">Friday</h4>
+
+                    <p class="card-text5">☀️</p>
+
+                    <p class="card-text5">
+                        <small>Max: 29°C | Min: 19°C</small>
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <!-- SATURDAY -->
+            <div class="card card-row">
+
+                <div class="card-body6">
+
+                    <h4 class="card-title6">Saturday</h4>
+
+                    <p class="card-text6">🌤️</p>
+
+                    <p class="card-text6">
+                        <small>Max: 27°C | Min: 18°C</small>
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <!-- SUNDAY -->
+            <div class="card card-row">
+
+                <div class="card-body7">
+
+                    <h4 class="card-title7">Sunday</h4>
+
+                    <p class="card-text7">🌧️</p>
+
+                    <p class="card-text7">
+                        <small>Max: 21°C | Min: 14°C</small>
+                    </p>
+
+                </div>
+
+            </div>
+
+
+        </div>
+
+    </div>
+
+
+    <!-- FOOTER -->
+    <footer>
+
+        Copyrights &copy; The Rights of this Page are Reserved.
+
+    </footer>
+
+
+    <!-- JAVASCRIPT -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>
